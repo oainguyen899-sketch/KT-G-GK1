@@ -1,0 +1,6 @@
+{
+  "name": "Bộ Đề Kiểm Tra Công Nghệ 7 - Giữa Kỳ 1",
+  "description": "Hồ sơ kiểm tra đánh giá định kỳ Giữa Học kỳ 1 môn Công nghệ lớp 7 theo Thông tư 22 và Quyết định 764 (Kết nối tri thức với cuộc sống)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
